@@ -19,7 +19,7 @@ Following the completed Phase-1 pilot (`v0.1`) and Stage II (`v0.2`: all 1,260 a
 | Public Question | Progress | Live Verified Ledger (Auto-Synced on Merge) |
 |---|---|---|
 | **300 National Laws: Baseline Formalization** | `██████████` **100.0%** | All **300 / 300** active PRC national laws completed **100%** structural baseline checks and **100.00%** rule formalization (**23,256 / 23,257** articles, **48,546** rights, duties, and penalty rules) |
-| **In-Depth Statute-by-Statute Verification** | `█░░░░░░░░░` **5.3%** (national laws) | Covering all **8 major legal branches**: **103** laws & regulations, **4,842** articles, and **6,492** machine-verified rule logic checks (**16 / 300** national laws, **35** judicial interpretations, **14** administrative regulations, and **38** departmental & local rules) |
+| **In-Depth Statute-by-Statute Verification** | `█░░░░░░░░░` **5.3%** (national laws) | Covering all **8 major legal branches**: **104** laws & regulations, **4,880** articles, and **7,478** machine-verified rule logic checks (**16 / 300** national laws, **36** judicial interpretations, **14** administrative regulations, and **38** departmental & local rules) |
 | **Legal Issues Found & Expert Verification** | `███████░░░` **73%** (core reviewed) | **50** issues mathematically verified and confirmed (**16 / 22** deep-audit items reviewed with 6 under review, plus **34** proved across the 300-law audit); **393** blind-screened candidates await legal-expert review (**148** high-priority), with **799** false alarms and intentional legislative discretion already filtered out |
 <!-- status-summary:end -->
 
