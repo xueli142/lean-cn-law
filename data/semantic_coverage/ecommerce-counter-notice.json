@@ -1,0 +1,146 @@
+[
+  {
+    "law_id": "cn_05_052",
+    "article": "42",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.notice_valid_iff"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "42",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.ecommerce_notice_omits_identity"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "42",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.valid_notice_without_service_info"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.counter_notice_valid_iff"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.transfer_duty_iff"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.no_arrival_no_termination"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.no_arrival_day_no_termination"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.termination_after_window"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.timely_complaint_blocks_termination"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.late_complaint_does_not_block"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.fifteen_day_window_length"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.judicial_termination_requires_arrival"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.judicial_termination_requires_lawful_transfer"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.judicial_termination_requires_working_day_cap"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.judicial_no_arrival_no_termination"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.judicial_cap_without_arrival"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.judicial_termination_after_period"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.judicial_timely_complaint_blocks"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.statute_and_reply_share_arrival_premise"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.strict_publication_disagreement"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.strict_judicial_agree_on_no_arrival"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.gap_has_no_unanimous_conclusion"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "43",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.all_readings_require_counter_notice"
+  },
+  {
+    "law_id": "cn_05_052",
+    "article": "44",
+    "module": "CnLaw.Semantics.Economic.ECommerce.CounterNotice",
+    "theorem": "CnLaw.Semantics.ECommerce.CounterNotice.publication_termination_requires_publication"
+  }
+]
