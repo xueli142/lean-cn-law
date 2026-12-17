@@ -336,6 +336,7 @@ theorem late_complaint_does_not_block (f : Flow) (d c : Nat)
   omega
 
 /-- 十五日窗口的净长度为十五日。 -/
+@[legal_auxiliary "十五日窗口净长度的纯算术性质"]
 theorem fifteen_day_window_length (d : Nat) : windowEnd d - d = 15 := by
   unfold windowEnd
   omega
@@ -487,6 +488,7 @@ theorem statute_and_reply_share_arrival_premise (f : Flow) :
    fun _ => candidates⟩
 
 /-- 合成分歧见证：反通知已尝试转送、未到达、已公示、期限内未收到投诉或者起诉通知。 -/
+@[legal_auxiliary "合成分歧见证，仅用于回归"]
 def gapCase : Flow :=
   { counterNoticeEvidence := .established
     transferredLawfully := .established
