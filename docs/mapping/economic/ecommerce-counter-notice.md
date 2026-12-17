@@ -24,7 +24,7 @@
 | 第 44 条 | 平台应及时公示通知、声明及处理结果。公示能否替代第 43 条的转送到达，条文未明确；公示拟制到达仅作为开放候选读法。 | `publication_termination_requires_publication`、`strict_publication_disagreement` |
 | 法释〔2020〕9号第 3 条 | 在依法转送的声明到达权利人后的合理期限内未收到投诉或者起诉通知的，平台应及时终止措施；因公证、认证等权利人无法控制的延迟不计入，期限最长不超过二十个工作日。合理期限末日与上限由外部核定。 | `judicial_termination_requires_arrival`、`judicial_termination_requires_lawful_transfer`、`judicial_termination_requires_working_day_cap`、`judicial_no_arrival_no_termination`、`judicial_cap_without_arrival`、`judicial_termination_after_period`、`judicial_timely_complaint_blocks`、`statute_and_reply_share_arrival_premise` |
 
-**配套规范。** [最高法法释〔2020〕9号](https://www.court.gov.cn/fabu/xiangqing/254921.html)（2020-09-14 施行）第 3 条；[法发〔2020〕32号指导意见](https://www.court.gov.cn/fabu/xiangqing/254931.html)第 4、5、7 条。指导意见第 5 条把权利人的真实身份信息列为通知“一般包括”的内容，第 4 条要求平台规则不得设置不合理条件或障碍，但没有规定反通知无法转送时的替代送达或期限起算。批复第 3 条同样以“依法转送的不存在侵权行为的声明到达知识产权权利人”为期间起算前提，未规定声明根本未送达时的处理。因此，上述配套规范没有填补“未到达”分支。
+**配套规范。** [最高法法释〔2020〕9号](https://www.court.gov.cn/fabu/xiangqing/254921.html)（2020-09-14 施行）第 3 条；[法发〔2020〕32号指导意见](https://www.court.gov.cn/fabu/xiangqing/254931.html)第 4、5、7 条。指导意见第 5 条把权利人的真实身份信息列为通知“一般包括”的内容，第 4 条要求平台规则不得设置不合理条件或障碍，但没有规定反通知无法转送时的替代送达或期限起算。批复第 3 条同样以“依法转送的不存在侵权行为的声明到达知识产权权利人”为期间起算前提，未规定声明根本未送达时的处理。因此，上述配套规范没有填补“未到达”分支。批复第 6 条还规定时际适用：本批复作出时尚未终审的案件适用本批复；已经终审、当事人申请再审或者按照审判监督程序决定再审的案件不适用。具体案件是否落入该时际范围，由适用机关核定，本模型不判断。
 
 ### 三种候选读法
 
